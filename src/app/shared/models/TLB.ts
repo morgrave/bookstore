@@ -21,5 +21,9 @@ export const TLB = {
       index: '4',
       name: '4화',
     },
+    {
+      index: '5',
+      name: '5화',
+    },
   ],
 };
