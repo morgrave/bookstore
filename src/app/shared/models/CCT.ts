@@ -57,5 +57,9 @@ export const CCT = {
       index: '13',
       name: '13화',
     },
+    {
+      index: '14',
+      name: '14화',
+    },
   ],
 };
