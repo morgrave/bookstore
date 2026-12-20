@@ -68163,6 +68163,10 @@ export const Campaigns = [
         index: '30-5',
         name: '30-5화: 사교도의 입맞춤',
       },
+      {
+        index: '30-6',
+        name: '30-6화: 사교도의 입맞춤',
+      },
     ],
   },
   CCT,
