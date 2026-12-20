@@ -164,5 +164,10 @@ export const BAG = {
       name: '22화',
       video: 'https://www.youtube.com/embed/Mu03IhnWB-4',
     },
+    {
+      index: '23',
+      name: '23화',
+      video: 'https://www.youtube.com/embed/ahml20D1KXM',
+    },
   ],
 };
